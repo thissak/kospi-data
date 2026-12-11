@@ -1,39 +1,38 @@
 {
-  "last_date": "2026-12-10",
+  "last_date": "2026-12-11",
   "first_date": "2025-01-02",
-  "ticker_count": 935,
-  "investor_count": 907,
+  "ticker_count": 934,
+  "investor_count": 906,
   "universe_count": 935,
-  "trading_days": 473,
+  "trading_days": 474,
   "last_run": {
     "mode": "daily",
     "range": [
-      "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "sources": {
-      "KIS": 934,
-      "FDR": 1
+      "KIS": 935
     },
     "price_failures": 0,
     "ok": true
   },
-  "updated_at": "2026-12-10T16:40:01",
+  "updated_at": "2026-12-11T16:40:03",
   "errors": [
     {
       "stage": "investor",
-      "code": "002840",
-      "error": "('Connection broken: IncompleteRead(32199 bytes read, 40030 more expected)', IncompleteRead(32199 bytes read, 40030 more expected))"
-    },
-    {
-      "stage": "investor",
-      "code": "005010",
+      "code": "234080",
       "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
     },
     {
       "stage": "investor",
-      "code": "092440",
+      "code": "499790",
       "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
+    },
+    {
+      "stage": "watch_investor",
+      "code": "041510",
+      "error": "('Connection broken: IncompleteRead(58112 bytes read, 17302 more expected)', IncompleteRead(58112 bytes read, 17302 more expected))"
     }
   ],
   "notes": [
