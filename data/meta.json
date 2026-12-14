@@ -1,15 +1,15 @@
 {
-  "last_date": "2026-12-11",
+  "last_date": "2026-12-14",
   "first_date": "2025-01-02",
   "ticker_count": 934,
-  "investor_count": 906,
+  "investor_count": 908,
   "universe_count": 935,
-  "trading_days": 474,
+  "trading_days": 475,
   "last_run": {
     "mode": "daily",
     "range": [
-      "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
     ],
     "sources": {
       "KIS": 935
@@ -17,22 +17,12 @@
     "price_failures": 0,
     "ok": true
   },
-  "updated_at": "2026-12-11T16:40:03",
+  "updated_at": "2026-12-14T16:40:00",
   "errors": [
     {
       "stage": "investor",
-      "code": "234080",
+      "code": "004700",
       "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
-    },
-    {
-      "stage": "investor",
-      "code": "499790",
-      "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
-    },
-    {
-      "stage": "watch_investor",
-      "code": "041510",
-      "error": "('Connection broken: IncompleteRead(58112 bytes read, 17302 more expected)', IncompleteRead(58112 bytes read, 17302 more expected))"
     }
   ],
   "notes": [
@@ -40,5 +30,5 @@
     "marcap_approx=1: 조회 시점 상장주식수 x 그날 종가로 계산한 추정값.",
     "종목 목록은 수집 시점 상장 종목 기준이라 기간 중 상장폐지 종목은 빠진다."
   ],
-  "watch_last_date": "2026-12-10"
+  "watch_last_date": "2026-12-14"
 }
