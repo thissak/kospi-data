@@ -1,15 +1,15 @@
 {
-  "last_date": "2026-12-14",
+  "last_date": "2026-12-15",
   "first_date": "2025-01-02",
   "ticker_count": 934,
-  "investor_count": 908,
+  "investor_count": 903,
   "universe_count": 935,
-  "trading_days": 475,
+  "trading_days": 476,
   "last_run": {
     "mode": "daily",
     "range": [
-      "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "sources": {
       "KIS": 935
@@ -17,12 +17,32 @@
     "price_failures": 0,
     "ok": true
   },
-  "updated_at": "2026-12-14T16:40:00",
+  "updated_at": "2026-12-15T16:40:01",
   "errors": [
     {
       "stage": "investor",
-      "code": "004700",
+      "code": "108670",
+      "error": "('Connection broken: IncompleteRead(63104 bytes read, 8869 more expected)', IncompleteRead(63104 bytes read, 8869 more expected))"
+    },
+    {
+      "stage": "investor",
+      "code": "108675",
       "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
+    },
+    {
+      "stage": "investor",
+      "code": "120030",
+      "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
+    },
+    {
+      "stage": "investor",
+      "code": "120110",
+      "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
+    },
+    {
+      "stage": "investor",
+      "code": "267260",
+      "error": "('Connection broken: IncompleteRead(57728 bytes read, 18626 more expected)', IncompleteRead(57728 bytes read, 18626 more expected))"
     }
   ],
   "notes": [
@@ -30,5 +50,5 @@
     "marcap_approx=1: 조회 시점 상장주식수 x 그날 종가로 계산한 추정값.",
     "종목 목록은 수집 시점 상장 종목 기준이라 기간 중 상장폐지 종목은 빠진다."
   ],
-  "watch_last_date": "2026-12-14"
+  "watch_last_date": "2026-12-15"
 }
