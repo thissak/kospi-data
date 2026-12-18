@@ -1,15 +1,15 @@
 {
-  "last_date": "2026-12-17",
+  "last_date": "2026-12-18",
   "first_date": "2025-01-02",
   "ticker_count": 934,
-  "investor_count": 894,
+  "investor_count": 904,
   "universe_count": 935,
-  "trading_days": 478,
+  "trading_days": 479,
   "last_run": {
     "mode": "daily",
     "range": [
-      "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "sources": {
       "KIS": 935
@@ -17,76 +17,21 @@
     "price_failures": 0,
     "ok": true
   },
-  "updated_at": "2026-12-17T16:40:02",
+  "updated_at": "2026-12-18T16:40:00",
   "errors": [
     {
       "stage": "investor",
-      "code": "000180",
-      "error": "('Connection broken: IncompleteRead(53504 bytes read, 18237 more expected)', IncompleteRead(53504 bytes read, 18237 more expected))"
-    },
-    {
-      "stage": "investor",
-      "code": "000210",
+      "code": "004440",
       "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
     },
     {
       "stage": "investor",
-      "code": "000220",
+      "code": "037710",
       "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
     },
     {
       "stage": "investor",
-      "code": "011690",
-      "error": "('Connection broken: IncompleteRead(60544 bytes read, 10624 more expected)', IncompleteRead(60544 bytes read, 10624 more expected))"
-    },
-    {
-      "stage": "investor",
-      "code": "011810",
-      "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
-    },
-    {
-      "stage": "investor",
-      "code": "012160",
-      "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
-    },
-    {
-      "stage": "investor",
-      "code": "025820",
-      "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
-    },
-    {
-      "stage": "investor",
-      "code": "036420",
-      "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
-    },
-    {
-      "stage": "investor",
-      "code": "052690",
-      "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
-    },
-    {
-      "stage": "investor",
-      "code": "145720",
-      "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
-    },
-    {
-      "stage": "investor",
-      "code": "145990",
-      "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
-    },
-    {
-      "stage": "investor",
-      "code": "145995",
-      "error": "('Connection broken: IncompleteRead(54912 bytes read, 14546 more expected)', IncompleteRead(54912 bytes read, 14546 more expected))"
-    },
-    {
-      "stage": "investor",
-      "code": "155660",
-      "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
-    },
-    {
-      "stage": "investor",
-      "code": "298050",
+      "code": "272450",
       "error": "HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Read timed out."
     }
   ],
@@ -95,5 +40,5 @@
     "marcap_approx=1: 조회 시점 상장주식수 x 그날 종가로 계산한 추정값.",
     "종목 목록은 수집 시점 상장 종목 기준이라 기간 중 상장폐지 종목은 빠진다."
   ],
-  "watch_last_date": "2026-12-17"
+  "watch_last_date": "2026-12-18"
 }
